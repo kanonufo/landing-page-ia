@@ -80,11 +80,13 @@
             <a class="boton boton--primario boton--grande" href="#registro">Reservar mi lugar ahora</a>
             <a class="boton boton--fantasma" href="#beneficios">Ver beneficios</a>
           </div>
-          <ul class="resumia-hero__garantias">
-            <li>Gratis durante la beta</li>
-            <li>Sin tarjeta</li>
-            <li>Datos privados</li>
-          </ul>
+          <aside class="resumia-hero__condiciones" aria-label="Condiciones de la beta">
+            <ul class="resumia-hero__garantias">
+              <li>Gratis durante la beta</li>
+              <li>Sin tarjeta</li>
+              <li>Datos privados</li>
+            </ul>
+          </aside>
         </div>
 
         <figure class="resumia-hero__media">
@@ -108,43 +110,53 @@
 
         <ul class="beneficios__lista">
           <li class="tarjeta-beneficio">
+            <article class="tarjeta-beneficio__contenido">
             <span class="tarjeta-beneficio__icono" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
             </span>
             <h3 class="tarjeta-beneficio__titulo">Acelera tu ritmo</h3>
             <p class="tarjeta-beneficio__texto">Procesa documentos extensos en segundos, no en horas de lectura.</p>
+          </article>
           </li>
 
           <li class="tarjeta-beneficio">
+            <article class="tarjeta-beneficio__contenido">
             <span class="tarjeta-beneficio__icono" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
             </span>
             <h3 class="tarjeta-beneficio__titulo">Extrae rigor académico</h3>
             <p class="tarjeta-beneficio__texto">Identifica argumentos centrales y conclusiones sin perder el contexto teórico.</p>
+          </article>
           </li>
 
           <li class="tarjeta-beneficio">
+            <article class="tarjeta-beneficio__contenido">
             <span class="tarjeta-beneficio__icono" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
             </span>
             <h3 class="tarjeta-beneficio__titulo">Protege tu investigación</h3>
             <p class="tarjeta-beneficio__texto">Tus archivos se mantienen privados y seguros bajo estrictas políticas de confidencialidad.</p>
+          </article>
           </li>
 
           <li class="tarjeta-beneficio">
+            <article class="tarjeta-beneficio__contenido">
             <span class="tarjeta-beneficio__icono" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 8v6l-4 2v-8L3 4z"/></svg>
             </span>
             <h3 class="tarjeta-beneficio__titulo">Filtra tu bibliografía</h3>
             <p class="tarjeta-beneficio__texto">Pasa de revisar 20 documentos en una semana a identificarlos en una sola tarde.</p>
+          </article>
           </li>
 
           <li class="tarjeta-beneficio">
+            <article class="tarjeta-beneficio__contenido">
             <span class="tarjeta-beneficio__icono" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
             </span>
             <h3 class="tarjeta-beneficio__titulo">Optimiza tu flujo</h3>
             <p class="tarjeta-beneficio__texto">Extrae ideas clave de un PDF de 50 páginas en menos de 3 minutos.</p>
+          </article>
           </li>
         </ul>
       </div>
@@ -190,6 +202,7 @@
 
         <ul class="testimonios__lista">
           <li class="tarjeta-testimonio">
+            <article class="tarjeta-testimonio__contenido">
             <p class="tarjeta-testimonio__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
             <blockquote class="tarjeta-testimonio__texto">
               <p>Con esta herramienta filtro los 15 PDFs semanales de mi investigación.
@@ -202,9 +215,11 @@
                 <span class="tarjeta-testimonio__cargo">Estudiante de maestría · Madrid</span>
               </span>
             </p>
+          </article>
           </li>
 
           <li class="tarjeta-testimonio">
+            <article class="tarjeta-testimonio__contenido">
             <p class="tarjeta-testimonio__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
             <blockquote class="tarjeta-testimonio__texto">
               <p>He logrado reducir el tiempo que dedico a revisar informes técnicos en un 60%.
@@ -217,9 +232,11 @@
                 <span class="tarjeta-testimonio__cargo">Analista · Ciudad de México</span>
               </span>
             </p>
+          </article>
           </li>
 
           <li class="tarjeta-testimonio">
+            <article class="tarjeta-testimonio__contenido">
             <p class="tarjeta-testimonio__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</p>
             <blockquote class="tarjeta-testimonio__texto">
               <p>Preparo mis clases con resúmenes que conservan las citas y los matices.
@@ -232,6 +249,7 @@
                 <span class="tarjeta-testimonio__cargo">Docente universitaria · Bogotá</span>
               </span>
             </p>
+          </article>
           </li>
         </ul>
       </div>

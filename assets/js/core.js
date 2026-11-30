@@ -147,6 +147,40 @@
     });
   }
 
+  /* =====================  Parallax del hero  ===================== */
+
+  function iniciarParallaxHero() {
+    const media = document.querySelector(".resumia-hero__media");
+    if (!media) return;
+
+    const reducido = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reducido.matches) return;
+
+    let pendiente = false;
+
+    function actualizar() {
+      // En móvil no se aplica el efecto.
+      if (window.innerWidth < 900) {
+        media.style.transform = "";
+        pendiente = false;
+        return;
+      }
+      const desplazamiento = Math.min(window.scrollY, 600);
+      media.style.transform = `translate3d(0, ${(-desplazamiento * 0.035).toFixed(2)}px, 0)`;
+      pendiente = false;
+    }
+
+    function solicitar() {
+      if (pendiente) return;
+      pendiente = true;
+      window.requestAnimationFrame(actualizar);
+    }
+
+    window.addEventListener("scroll", solicitar, { passive: true });
+    window.addEventListener("resize", solicitar, { passive: true });
+    actualizar();
+  }
+
   /* =====================  Arranque  ===================== */
 
   actualizarAnio();
@@ -154,4 +188,5 @@
   iniciarEfectoHeader();
   iniciarMenuMovil();
   iniciarTema();
+  iniciarParallaxHero();
 })();

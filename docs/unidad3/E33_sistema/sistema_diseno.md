@@ -77,7 +77,7 @@ IIFE y script al final del body.
 
 | N.º | Componente | Función en la landing | Clase contenedora | Encapsulación JS |
 |---|---|---|---|---|
-| 1 | Hero | Presentación visual y propuesta de valor | `resumia-hero` | Sin JS propio; usa tokens y animación CSS. |
+| 1 | Hero | Presentación visual y propuesta de valor | `resumia-hero` | IIFE en `core.js` (bloque hero); parallax sutil con `requestAnimationFrame`. |
 | 2 | FAQ | Interacción: acordeón de preguntas | `resumia-faq` | IIFE en `assets/js/faq.js`; ARIA y teclado. |
 | 3 | Contador | Conversión: urgencia de la cohorte | `resumia-countdown` | IIFE en `assets/js/countdown.js`; fecha persistida. |
 | 4 | Progreso + volver arriba | Navegación y utilidad | `resumia-progress`, `resumia-top` | IIFE en `assets/js/scroll-progress.js`; `requestAnimationFrame`. |
@@ -100,7 +100,11 @@ CREDA se usa en este documento como **Contexto, Rol, Ejemplos, Detalles y Acció
 
 **Tokens usados:** `--color-fondo-alt`, `--color-acento`, `--fuente-titulos`, `--espacio-xl`, `--radio-grande` (5).
 
-### Snippet 2 — FAQ (interacción)
+El hero incluye un bloque de parallax dentro de `core.js`, encapsulado en la IIFE: usa `requestAnimationFrame`, un listener `passive` y se desactiva en móvil o con `prefers-reduced-motion`.
+
+![Hero con etiquetas flotantes y garantías](../capturas/hero.png)
+
+### Snippet 2 - FAQ (interacción)
 
 **Prompt CREDA**
 
@@ -150,7 +154,9 @@ CREDA se usa en este documento como **Contexto, Rol, Ejemplos, Detalles y Acció
 | IIFE | Cada archivo JS abre `(function () { "use strict"; … })();` | Revisión de los cinco archivos; no hay variables globales. |
 | Script al final del body | `core.js`, `form-persistence.js`, `faq.js`, `countdown.js`, `scroll-progress.js` | `estructura.json` registra el orden. |
 | Al menos 3 custom properties por snippet | 5 tokens por snippet (tabla anterior) | Inspección de CSS y búsqueda de `var(--…)`. |
-| Cero errores en consola | 0 errores y 0 respuestas 4xx | `consola_devtools.json` y captura de DevTools. |
+| Cero errores en consola | 0 errores y 0 respuestas 4xx | `consola_devtools.json`, `consola_por_snippet.json` y captura de DevTools. |
+
+La consola es única para la página y se verificó con los cuatro snippets activos. El registro por snippet (`consola_por_snippet.json`) reporta cero errores en hero, FAQ, contador y progreso; la captura `devtools_consola_ok.png` muestra la consola con los cuatro componentes cargados.
 
 ## Verificación final
 

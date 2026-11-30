@@ -83,7 +83,7 @@ Los prompts se conservan en [`docs/prompts.md`](docs/prompts.md) y [`docs/unidad
 ├── styles.css
 ├── assets/
 │   ├── js/
-│   │   ├── core.js                 # tema, cabecera, animaciones, año
+│   │   ├── core.js                 # tema, cabecera, parallax, animaciones, año
 │   │   ├── form-persistence.js     # autoguardado, restauración, envío, convertido
 │   │   ├── faq.js                  # acordeón accesible
 │   │   ├── countdown.js            # contador persistente
