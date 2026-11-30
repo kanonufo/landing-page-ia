@@ -1,0 +1,61 @@
+{
+  "auditoria": "Incremento 0 — brief, sitemap, flujo y objeciones",
+  "fecha": "2026-11-30T09:06:20.447818+00:00",
+  "archivo": "docs/producto/01_brief_sitemap.md",
+  "checks": [
+    {
+      "id": "O0.1",
+      "question": "Alcance explícito y coherente con solo diseño",
+      "status": "pass",
+      "evidence": "§0 y §10; rama producto"
+    },
+    {
+      "id": "O0.2",
+      "question": "Perfiles con necesidad y objeción",
+      "status": "pass",
+      "evidence": "3 perfiles en §2"
+    },
+    {
+      "id": "O0.3",
+      "question": "Promesa medible y sin cifras inventadas",
+      "status": "pass",
+      "evidence": "§1, §7, §8; umbral de publicación y regla de no usar 100 %"
+    },
+    {
+      "id": "O0.4",
+      "question": "Sitemap completo",
+      "status": "pass",
+      "evidence": "13 secciones en §3"
+    },
+    {
+      "id": "O0.5",
+      "question": "Flujo y estados completos",
+      "status": "pass",
+      "evidence": "9 pasos y 15 estados"
+    },
+    {
+      "id": "O0.6",
+      "question": "Objeciones mapeadas",
+      "status": "pass",
+      "evidence": "7 objeciones en §6"
+    },
+    {
+      "id": "O0.7",
+      "question": "Confianza y marco legal",
+      "status": "pass",
+      "evidence": "§3 y §6"
+    },
+    {
+      "id": "O0.8",
+      "question": "Viabilidad técnica identificada",
+      "status": "pass_with_observations",
+      "evidence": "§9; OCR y pagos quedan como observaciones"
+    }
+  ],
+  "gate": "pass_with_observations",
+  "observaciones": [
+    "OCR y DOCX requieren validación de proveedor y costo.",
+    "Pagos sin proveedor definido.",
+    "Formspree solo para marketing; no para autenticación."
+  ]
+}
