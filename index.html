@@ -75,7 +75,11 @@
             <a class="boton boton--primario boton--grande" href="#registro">Reservar mi lugar ahora</a>
             <a class="boton boton--fantasma" href="#beneficios">Ver beneficios</a>
           </div>
-          <p class="resumia-hero__nota">Acceso gratuito durante la beta. No solicitamos tarjeta de crédito y respetamos tu privacidad.</p>
+          <ul class="resumia-hero__garantias">
+            <li>Gratis durante la beta</li>
+            <li>Sin tarjeta</li>
+            <li>Datos privados</li>
+          </ul>
         </div>
 
         <figure class="resumia-hero__media">
@@ -328,20 +332,23 @@
             <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
           </div>
 
-          <!-- Nombre -->
-          <div class="campo">
-            <label class="campo__etiqueta" for="nombre">Nombre <span aria-hidden="true">*</span></label>
-            <input class="campo__control" type="text" id="nombre" name="nombre"
-                   autocomplete="name" required aria-describedby="error-nombre">
-            <p class="campo__error" id="error-nombre" role="alert" hidden></p>
-          </div>
+          <!-- Nombre y correo en una fila en pantallas grandes -->
+          <div class="formulario__fila">
+            <!-- Nombre -->
+            <div class="campo">
+              <label class="campo__etiqueta" for="nombre">Nombre <span aria-hidden="true">*</span></label>
+              <input class="campo__control" type="text" id="nombre" name="nombre"
+                     autocomplete="name" required aria-describedby="error-nombre">
+              <p class="campo__error" id="error-nombre" role="alert" hidden></p>
+            </div>
 
-          <!-- Email -->
-          <div class="campo">
-            <label class="campo__etiqueta" for="email">Correo electrónico <span aria-hidden="true">*</span></label>
-            <input class="campo__control" type="email" id="email" name="email"
-                   autocomplete="email" required aria-describedby="error-email">
-            <p class="campo__error" id="error-email" role="alert" hidden></p>
+            <!-- Email -->
+            <div class="campo">
+              <label class="campo__etiqueta" for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input class="campo__control" type="email" id="email" name="email"
+                     autocomplete="email" required aria-describedby="error-email">
+              <p class="campo__error" id="error-email" role="alert" hidden></p>
+            </div>
           </div>
 
           <!-- Interés / rol -->
