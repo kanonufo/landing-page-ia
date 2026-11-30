@@ -18,6 +18,10 @@ Proyecto de la electiva *Landing Pages: Desarrollo web acelerado con Google AI S
 - **Repositorio:** <https://github.com/kanonufo/landing-page-ia>
 - **Local:** abre `index.html` o sirve la carpeta con `python -m http.server 8788`.
 
+## Guía de entrega
+
+El archivo [`ENTREGA.md`](ENTREGA.md) resume el contenido del ZIP de entrega, los enlaces principales y los pasos de verificación.
+
 ## Qué incluye
 
 - **Hero** con propuesta de valor, dos CTA e ilustración vectorial.
