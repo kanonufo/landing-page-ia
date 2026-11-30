@@ -8,6 +8,20 @@
   <p class="apa-portada-dato">30 de noviembre de 2026</p>
 </div>
 
+<div class="apa-video-portada">
+  <h1 class="apa-video-titulo">Video de la presentación</h1>
+  <p class="apa-video-subtitulo">ResumIA · Presentación oral del proyecto · 11 min 21 s</p>
+
+  <a class="apa-video-enlace" href="https://youtu.be/RWPANQKzXgY">
+    <img class="apa-video-miniatura" src="media/video_presentacion.jpg" alt="Miniatura del video de la presentación oral de ResumIA">
+    <span class="apa-video-play" aria-hidden="true">▶</span>
+  </a>
+
+  <p class="apa-video-url"><a href="https://youtu.be/RWPANQKzXgY">https://youtu.be/RWPANQKzXgY</a></p>
+
+  <div class="apa-video-qr"><img src="media/qr_video.png" alt="Código QR con el enlace al video de la presentación"><p>Pulse la miniatura o el enlace, o escanee el código QR con el teléfono para abrir el video en YouTube.</p></div>
+</div>
+
 <div class="page-break"></div>
 
 # Resumen
