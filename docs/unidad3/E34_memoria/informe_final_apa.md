@@ -280,9 +280,9 @@ La verificación final se ejecutó sobre el sitio publicado, no sobre una copia 
 | Lighthouse Accessibility | 100 |
 | Lighthouse Best Practices | 100 |
 | Lighthouse SEO | 100 |
-| Largest Contentful Paint | 1.0 s |
-| Total Blocking Time | 60 ms |
-| Cumulative Layout Shift | 0.001 |
+| Largest Contentful Paint | 1.7 s |
+| Total Blocking Time | 0 ms |
+| Cumulative Layout Shift | 0 |
 | Responsive | 375, 768 y 1280 px verificados |
 
 <p class="apa-nota"><em>Nota.</em> Medición con Lighthouse 13.6.0, emulación móvil y throttling simulado, el 30 de noviembre de 2026. El reporte completo se conserva en `docs/unidad3/E34_memoria/verificacion/`.</p>

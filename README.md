@@ -130,7 +130,7 @@ Comprobación ejecutada el **30 de noviembre de 2026** sobre el sitio en producc
 | Versión desplegada | **Idéntica al repositorio** (`index.html`, `styles.css` y los 5 módulos JS) |
 | Consola del navegador | **0 errores**, 0 excepciones, 0 respuestas 4xx |
 | Lighthouse 13.6.0 (móvil) | **Performance 100 · Accessibility 100 · Best Practices 100 · SEO 100** |
-| Métricas | LCP 1.0 s · TBT 60 ms · CLS 0.001 |
+| Métricas | LCP 1.7 s · TBT 0 ms · CLS 0 |
 
 Evidencias: [`anexo_verificacion.pdf`](docs/unidad3/E34_memoria/anexo_verificacion.pdf) · [`reporte Lighthouse`](docs/unidad3/E34_memoria/verificacion/lighthouse_live.html) · [`datos crudos`](docs/unidad3/E34_memoria/verificacion/verificacion_live.json)
 
