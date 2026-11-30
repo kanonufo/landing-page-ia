@@ -14,6 +14,7 @@ const docs = [
   ["docs/unidad3/E32_persistencia/guion_video.md", "docs/unidad3/E32_persistencia/guion_video.pdf"],
   ["docs/unidad3/E33_sistema/sistema_diseno.md", "docs/unidad3/E33_sistema/sistema_diseno.pdf"],
   ["docs/unidad3/E34_memoria/memoria.md", "docs/unidad3/E34_memoria/memoria.pdf"],
+  ["docs/unidad3/E34_memoria/anexo_verificacion.md", "docs/unidad3/E34_memoria/anexo_verificacion.pdf"],
   ["docs/unidad3/E34_memoria/guion_presentacion_literal.md", "docs/unidad3/E34_memoria/guion_presentacion_literal.pdf"],
   ["docs/unidad3/prompts_unidad3.md", "docs/unidad3/prompts_unidad3.pdf"]
 ];

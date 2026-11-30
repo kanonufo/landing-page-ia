@@ -1,0 +1,83 @@
+{
+  "fechaVerificacion": "2026-11-30T07:11:23.069Z",
+  "url": "https://kanonufo.github.io/landing-page-ia/",
+  "navegador": "Chromium headless (Playwright)",
+  "tiempoDeCargaRedMs": 887,
+  "erroresConsola": [],
+  "erroresDePagina": [],
+  "respuestas4xx5xx": [],
+  "contenido": {
+    "titulo": "ResumIA | Resume PDFs complejos en minutos con IA",
+    "h1": "Resume PDFs complejos en minutos, no horas",
+    "secciones": [
+      "",
+      "beneficios",
+      "como-funciona",
+      "testimonios",
+      "faq",
+      "acceso",
+      "registro",
+      "privacidad"
+    ],
+    "testimonios": 3,
+    "customProperties": 32,
+    "snippets": {
+      "faq": true,
+      "countdown": true,
+      "progreso": true,
+      "formulario": true
+    },
+    "scriptsAlFinalDelBody": [
+      "assets/js/core.js",
+      "assets/js/form-persistence.js",
+      "assets/js/faq.js",
+      "assets/js/countdown.js",
+      "assets/js/scroll-progress.js"
+    ],
+    "formularioPresente": true
+  },
+  "comparacionConRepositorio": [
+    {
+      "archivo": "index.html",
+      "bytesRemotos": 23376,
+      "bytesLocales": 23807,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "styles.css",
+      "bytesRemotos": 24695,
+      "bytesLocales": 25864,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "assets/js/core.js",
+      "bytesRemotos": 3806,
+      "bytesLocales": 3922,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "assets/js/form-persistence.js",
+      "bytesRemotos": 12071,
+      "bytesLocales": 12477,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "assets/js/faq.js",
+      "bytesRemotos": 2354,
+      "bytesLocales": 2424,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "assets/js/countdown.js",
+      "bytesRemotos": 3184,
+      "bytesLocales": 3287,
+      "identicoNormalizandoFinDeLinea": true
+    },
+    {
+      "archivo": "assets/js/scroll-progress.js",
+      "bytesRemotos": 1763,
+      "bytesLocales": 1823,
+      "identicoNormalizandoFinDeLinea": true
+    }
+  ]
+}

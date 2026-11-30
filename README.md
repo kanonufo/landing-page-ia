@@ -114,7 +114,21 @@ Los prompts se conservan en [`docs/prompts.md`](docs/prompts.md) y [`docs/unidad
 - **E3.1:** [`informe_auditoria.pdf`](docs/unidad3/E31_auditoria/informe_auditoria.pdf) · [`codigo_original.html`](docs/unidad3/E31_auditoria/codigo_original.html) · [`codigo_corregido.html`](docs/unidad3/E31_auditoria/codigo_corregido.html)
 - **E3.2:** [`diseno_persistencia.pdf`](docs/unidad3/E32_persistencia/diseno_persistencia.pdf) · [`persistencia.html`](docs/unidad3/E32_persistencia/persistencia.html) · [video de demostración](https://kanonufo.github.io/landing-page-ia/docs/unidad3/E32_persistencia/demo_persistencia.mp4) · [`guion_video.pdf`](docs/unidad3/E32_persistencia/guion_video.pdf)
 - **E3.3:** [`sistema_diseno.pdf`](docs/unidad3/E33_sistema/sistema_diseno.pdf)
-- **E3.4:** [`memoria.pdf`](docs/unidad3/E34_memoria/memoria.pdf) · [`presentacion_resumia.pptx`](docs/unidad3/E34_memoria/presentacion_resumia.pptx) · [`guion_presentacion_literal.pdf`](docs/unidad3/E34_memoria/guion_presentacion_literal.pdf) · [video de la presentación](https://youtu.be/RWPANQKzXgY)
+- **E3.4:** [`memoria.pdf`](docs/unidad3/E34_memoria/memoria.pdf) · [`anexo_verificacion.pdf`](docs/unidad3/E34_memoria/anexo_verificacion.pdf) · [`presentacion_resumia.pptx`](docs/unidad3/E34_memoria/presentacion_resumia.pptx) · [`guion_presentacion_literal.pdf`](docs/unidad3/E34_memoria/guion_presentacion_literal.pdf) · [video de la presentación](https://youtu.be/RWPANQKzXgY)
+
+## Verificación de publicación
+
+Comprobación ejecutada el **30 de noviembre de 2026** sobre el sitio en producción (no sobre una copia local):
+
+| Comprobación | Resultado |
+|---|---|
+| URL pública | **HTTP 200** |
+| Versión desplegada | **Idéntica al repositorio** (`index.html`, `styles.css` y los 5 módulos JS) |
+| Consola del navegador | **0 errores**, 0 excepciones, 0 respuestas 4xx |
+| Lighthouse 13.6.0 (móvil) | **Performance 100 · Accessibility 100 · Best Practices 100 · SEO 100** |
+| Métricas | LCP 1.7 s · TBT 50 ms · CLS 0 |
+
+Evidencias: [`anexo_verificacion.pdf`](docs/unidad3/E34_memoria/anexo_verificacion.pdf) · [`reporte Lighthouse`](docs/unidad3/E34_memoria/verificacion/lighthouse_live.html) · [`datos crudos`](docs/unidad3/E34_memoria/verificacion/verificacion_live.json)
 
 ## Créditos
 
