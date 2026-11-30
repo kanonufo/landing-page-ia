@@ -42,9 +42,9 @@
 <p class="apa-toc-item"><span class="apa-toc-nombre">Resultados</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">19</span></p>
 <p class="apa-toc-item"><span class="apa-toc-nombre">Decisiones técnicas</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">22</span></p>
 <p class="apa-toc-item"><span class="apa-toc-nombre">Discusión</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">23</span></p>
-<p class="apa-toc-item"><span class="apa-toc-nombre">Conclusiones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">25</span></p>
-<p class="apa-toc-item"><span class="apa-toc-nombre">Recomendaciones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">25</span></p>
-<p class="apa-toc-item"><span class="apa-toc-nombre">Referencias</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">27</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Conclusiones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">26</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Recomendaciones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">26</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Referencias</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">28</span></p>
 <p class="apa-toc-item"><span class="apa-toc-nombre">Anexos</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">29</span></p>
 </div>
 <div class="apa-stats">
@@ -81,25 +81,25 @@ El alcance del trabajo es académico y demostrativo. El producto es ficticio, el
 
 ## Landing pages, usabilidad y conversión
 
-Una landing page efectiva reduce la fricción entre la promesa y la acción. Krug (2014) insiste en que el usuario no lee la página, la escanea, y que cada elemento debe responder a una pregunta inmediata: qué es esto, qué puedo hacer y por qué debería hacerlo. Esa idea guió la jerarquía del hero, la redacción de los beneficios y la ubicación de los llamados a la acción. El Nielsen Norman Group (2024) define la usabilidad como la facilidad con la que los usuarios pueden aprender, usar y recordar una interfaz, y destaca la importancia de la prevención de errores y la retroalimentación clara. En ResumIA, la usabilidad se tradujo en validación con mensajes asociados a cada campo, estados de carga y error anunciados con `aria-live`, y un flujo de conversión que conserva el borrador del formulario.
+Una landing page efectiva reduce la fricción entre la promesa y la acción. Krug (2014) insiste en que el usuario no lee la página, la escanea, y que cada elemento debe responder a una pregunta inmediata: qué es esto, qué puedo hacer y por qué debería hacerlo. Esa idea guió la jerarquía del hero, la redacción de los beneficios y la ubicación de los llamados a la acción. Budiu (2026) define la usabilidad como la facilidad con la que los usuarios pueden aprender, usar y recordar una interfaz, y destaca la importancia de la prevención de errores y la retroalimentación clara. En ResumIA, la usabilidad se tradujo en validación con mensajes asociados a cada campo, estados de carga y error anunciados con `aria-live`, y un flujo de conversión que conserva el borrador del formulario.
 
 La conversión no depende solo del copy. Depende de la confianza: prueba social, transparencia sobre el tratamiento de datos y coherencia visual. Por eso la página incluye tres testimonios, un aviso de privacidad y un formulario que explica qué ocurre con la información. La propuesta de valor se redactó para un público académico específico, no para “todo el mundo”, y se evitó el lenguaje absoluto que promete reemplazar el criterio del lector.
 
 ## Desarrollo asistido por inteligencia artificial
 
-Los modelos de lenguaje han transformado la producción de interfaces: permiten pasar de una idea a un prototipo funcional en minutos. Google (2025a) documenta Google AI Studio como un entorno para experimentar con Gemini y generar contenido, código y estructuras de aplicación. Sin embargo, la facilidad de generación no elimina la necesidad de verificación. OWASP Foundation (2025) advierte que la inyección de HTML es una de las vulnerabilidades más comunes y que la validación y la codificación de la salida son controles esenciales. En el código generado para este proyecto apareció exactamente ese patrón: un saludo construido con `innerHTML` a partir del nombre del usuario. El hallazgo confirma que la revisión humana no es un trámite: es el control que separa un borrador de un producto.
+Los modelos de lenguaje han transformado la producción de interfaces: permiten pasar de una idea a un prototipo funcional en minutos. Google (n.d.-a) documenta Google AI Studio como un entorno para experimentar con Gemini y generar contenido, código y estructuras de aplicación. Sin embargo, la facilidad de generación no elimina la necesidad de verificación. OWASP Foundation (n.d.) advierte que la inyección de HTML es una de las vulnerabilidades más comunes y que la validación y la codificación de la salida son controles esenciales. En el código generado para este proyecto apareció exactamente ese patrón: un saludo construido con `innerHTML` a partir del nombre del usuario. El hallazgo confirma que la revisión humana no es un trámite: es el control que separa un borrador de un producto.
 
 La literatura de ingeniería de software ofrece un marco para gobernar ese proceso. Sommerville (2016) distingue entre la especificación, el diseño, la implementación, la verificación y la evolución; el proyecto aplicó esa lógica a una escala pequeña mediante cinco fases, un protocolo de auditoría y un historial de cambios legible. La IA se utilizó como generadora de borradores y la persona como responsable de la especificación, la verificación y la decisión final.
 
 ## Estándares web, accesibilidad y rendimiento
 
-La página se construyó sobre estándares abiertos. WHATWG (2025) define el HTML como un lenguaje vivo que evoluciona con la web; W3C (2018) establece en WCAG 2.1 los criterios de accesibilidad que se tomaron como referencia: contraste, foco visible, etiquetas asociadas, jerarquía de encabezados y regiones de estado. La accesibilidad no se trató como un añadido: los formularios usan `label for`, `aria-describedby`, `role="alert"` y regiones `aria-live`; los componentes interactivos se operan con teclado; y las animaciones respetan `prefers-reduced-motion`.
+La página se construyó sobre estándares abiertos. WHATWG (n.d.) define el HTML como un lenguaje vivo que evoluciona con la web; W3C (2018) establece en WCAG 2.1 los criterios de accesibilidad que se tomaron como referencia: contraste, foco visible, etiquetas asociadas, jerarquía de encabezados y regiones de estado. La accesibilidad no se trató como un añadido: los formularios usan `label for`, `aria-describedby`, `role="alert"` y regiones `aria-live`; los componentes interactivos se operan con teclado; y las animaciones respetan `prefers-reduced-motion`.
 
-El rendimiento se midió con Lighthouse (Google, 2025b) y PageSpeed Insights (Google, 2025c). La decisión de cargar las tipografías con `preload` y `media="print" onload`, de declarar dimensiones en las imágenes y de evitar librerías externas respondió a las métricas de LCP, CLS y TBT. La verificación final en producción obtuvo 100 puntos en las cuatro categorías, lo que confirma que la simplicidad técnica y el cuidado de los recursos tienen un efecto medible.
+El rendimiento se midió con Lighthouse (Google, n.d.-b) y PageSpeed Insights (Google, n.d.-c). La decisión de cargar las tipografías con `preload` y `media="print" onload`, de declarar dimensiones en las imágenes y de evitar librerías externas respondió a las métricas de LCP, CLS y TBT. La verificación final en producción obtuvo 100 puntos en las cuatro categorías, lo que confirma que la simplicidad técnica y el cuidado de los recursos tienen un efecto medible.
 
 ## Persistencia en el cliente
 
-La persistencia se resolvió con `localStorage`, documentado por Mozilla (2025a) como un almacenamiento clave-valor síncrono, con una cuota típica de varios megabytes y sin transmisión automática por la red. Se descartaron `sessionStorage`, porque se pierde al cerrar la pestaña, y las cookies, porque se envían en cada petición y añaden ruido de privacidad. El envío externo se implementó con `fetch` (Mozilla, 2025b), `AbortController` y comprobación de `response.ok`, y la integración con Formspree (2025) se documentó como ruta de producción. La demo académica utiliza `https://httpbin.org/post` para verificar el `POST` sin depender de una cuenta.
+La persistencia se resolvió con `localStorage`, documentado por Mozilla (2026b) como un almacenamiento clave-valor síncrono, con una cuota típica de varios megabytes y sin transmisión automática por la red. Se descartaron `sessionStorage`, porque se pierde al cerrar la pestaña, y las cookies, porque se envían en cada petición y añaden ruido de privacidad. El envío externo se implementó con `fetch` (Mozilla, 2026a), `AbortController` y comprobación de `response.ok`, y la integración con Formspree (n.d.) se documentó como ruta de producción. La demo académica utiliza `https://httpbin.org/post` para verificar el `POST` sin depender de una cuenta.
 
 # Metodología
 
@@ -305,7 +305,7 @@ Las pruebas automatizadas y manuales confirmaron el flujo completo. El autoguard
 
 ## Repositorio y gestión
 
-El repositorio público se organizó con Conventional Commits (Conventional Commits, 2025), un README profesional, seis Issues etiquetados y cerrados con referencia al commit de resolución, y un tablero Kanban con ocho tarjetas. El historial permite reconstruir la evolución del producto: identidad visual, copy, accesibilidad, validación, modo oscuro, persistencia, snippets y documentación. GitHub Pages publica la rama `master` y la URL responde públicamente (GitHub, 2025a). La verificación de publicación comparó los archivos servidos con el repositorio y confirmó que la versión desplegada es la versión final, no una copia anterior.
+El repositorio público se organizó con Conventional Commits (Conventional Commits, n.d.), un README profesional, seis Issues etiquetados y cerrados con referencia al commit de resolución, y un tablero Kanban con ocho tarjetas (GitHub, n.d.-a). El historial permite reconstruir la evolución del producto: identidad visual, copy, accesibilidad, validación, modo oscuro, persistencia, snippets y documentación. GitHub Pages publica la rama `master` y la URL responde públicamente (GitHub, n.d.-b). La verificación de publicación comparó los archivos servidos con el repositorio y confirmó que la versión desplegada es la versión final, no una copia anterior.
 
 ## Videos del proyecto
 
@@ -366,35 +366,35 @@ Para una versión de producción se recomienda sustituir `httpbin` por un endpoi
 
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
 
-Conventional Commits. (2025). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
+Budiu, R. (2026, November 6). *Usability 101: Introduction to usability*. Nielsen Norman Group. https://www.nngroup.com/articles/usability-101-introduction-to-usability/
 
-Formspree. (2025). *Formspree documentation*. https://help.formspree.io/
+Conventional Commits. (n.d.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
 
-GitHub. (2025a). *About GitHub Pages*. https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages
+Formspree. (n.d.). *Formspree Docs*. https://help.formspree.io/
 
-GitHub. (2025b). *About Projects*. https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
+GitHub. (n.d.-a). *About Projects*. https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
 
-Google. (2025a). *Google AI Studio*. https://aistudio.google.com/
+GitHub. (n.d.-b). *What is GitHub Pages?* https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
 
-Google. (2025b). *Lighthouse overview*. https://developer.chrome.com/docs/lighthouse/overview
+Google. (n.d.-a). *Google AI Studio*. https://aistudio.google.com/
 
-Google. (2025c). *PageSpeed Insights*. https://pagespeed.web.dev/
+Google. (n.d.-b). *Introduction to Lighthouse*. https://developer.chrome.com/docs/lighthouse/overview
+
+Google. (n.d.-c). *PageSpeed Insights*. https://pagespeed.web.dev/
 
 Krug, S. (2014). *Don't make me think, revisited: A common sense approach to web usability* (3rd ed.). New Riders.
 
-Mozilla. (2025a). *Window.localStorage*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+Mozilla. (2026a, June 8). *Fetch API*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 
-Mozilla. (2025b). *Fetch API*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+Mozilla. (2026b, October 12). *Window: localStorage property*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
 
-Nielsen Norman Group. (2024). *Usability 101: Introduction to usability*. https://www.nngroup.com/articles/usability-101-introduction-to-usability/
-
-OWASP Foundation. (2025). *Cross Site Scripting (XSS)*. https://owasp.org/www-community/attacks/xss/
+OWASP Foundation. (n.d.). *Cross Site Scripting (XSS)*. https://community.owasp.org/attacks/xss/
 
 Sommerville, I. (2016). *Software engineering* (10th ed.). Pearson.
 
 W3C. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*. https://www.w3.org/TR/WCAG21/
 
-WHATWG. (2025). *HTML Living Standard*. https://html.spec.whatwg.org/
+WHATWG. (n.d.). *HTML Standard*. https://html.spec.whatwg.org/
 
 </div>
 
