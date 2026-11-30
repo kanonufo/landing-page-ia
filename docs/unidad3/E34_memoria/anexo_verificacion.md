@@ -6,7 +6,7 @@
 **Sitio publicado:** <https://kanonufo.github.io/landing-page-ia/>
 **Repositorio:** <https://github.com/kanonufo/landing-page-ia>
 **Fecha de verificación:** 30 de noviembre de 2026.
-**Commit de referencia:** `7de45c4`.
+**Commit de referencia:** `f041bff`.
 **Nivel:** DoK 4 — Pensamiento extendido.
 
 ## 1. Motivo de este anexo
@@ -19,14 +19,14 @@ La retroalimentación de la Unidad 3 calificó la entrega con 4.4/5 y dejó una 
 |---|---|---|
 | Disponibilidad de la URL | `GET` a la URL pública desde un cliente sin sesión | **HTTP 200** |
 | Versión desplegada | Descarga de los 7 archivos principales y comparación con el repositorio, normalizando el fin de línea (CRLF/LF) | **7 de 7 idénticos** |
-| Contenido de la versión final | Inspección del DOM de la página publicada | Hero con garantías, beneficios 3 + 2, 3 testimonios, FAQ, contador, formulario en dos columnas y aviso legal presentes |
+| Contenido de la versión final | Inspección del DOM de la página publicada | Hero con garantías y etiquetas flotantes, beneficios 3 + 2, 3 testimonios, FAQ partido, contador, formulario en dos columnas y menú móvil |
 | Snippets desplegados | Búsqueda de las clases y scripts en el DOM | `resumia-faq`, `resumia-countdown`, `resumia-progress` y formulario con persistencia activos |
 | Scripts al final del `body` | Inspección del orden de `<script src>` | Los 5 módulos se cargan al final del documento |
 | Consola del navegador | Chromium headless con `console`, `pageerror` y `response` monitoreados | **0 errores, 0 excepciones** |
 | Recursos | Registro de todas las respuestas de red | **0 respuestas 4xx/5xx** |
-| Tiempo de carga de red | `networkidle` desde el cliente de verificación | **937 ms** |
+| Tiempo de carga de red | `networkidle` desde el cliente de verificación | **874 ms** |
 
-La comparación de archivos cubrió `index.html`, `styles.css` y los cinco módulos JavaScript (`core.js`, `form-persistence.js`, `faq.js`, `countdown.js`, `scroll-progress.js`). Las diferencias de tamaño corresponden únicamente a los saltos de línea del repositorio en Windows; al normalizarlos, el contenido es idéntico. La conclusión es que **GitHub Pages publica exactamente la versión final del repositorio**, no una versión anterior. La versión verificada incluye el rediseño final: garantías visuales en el hero, beneficios en rejilla 3 + 2, testimonios en tres columnas, FAQ de 820 px y formulario de 620 px con nombre y correo en dos columnas.
+La comparación de archivos cubrió `index.html`, `styles.css` y los cinco módulos JavaScript (`core.js`, `form-persistence.js`, `faq.js`, `countdown.js`, `scroll-progress.js`). Las diferencias de tamaño corresponden únicamente a los saltos de línea del repositorio en Windows; al normalizarlos, el contenido es idéntico. La conclusión es que **GitHub Pages publica exactamente la versión final del repositorio**, no una versión anterior. La versión verificada incluye el rediseño final: garantías y etiquetas flotantes en el hero, beneficios en rejilla 3 + 2, testimonios en tres columnas, FAQ partido en dos columnas (1040 px), formulario de 620 px con nombre y correo en dos columnas y menú móvil accesible.
 
 ## 3. Verificación de Lighthouse
 
@@ -42,13 +42,13 @@ Medición ejecutada sobre `https://kanonufo.github.io/landing-page-ia/` con Ligh
 | Métrica | Valor |
 |---|---|
 | First Contentful Paint | 1.0 s |
-| Largest Contentful Paint | 1.7 s |
-| Total Blocking Time | 0 ms |
-| Cumulative Layout Shift | 0 |
-| Speed Index | 1.2 s |
-| Time to Interactive | 1.7 s |
+| Largest Contentful Paint | 1.0 s |
+| Total Blocking Time | 60 ms |
+| Cumulative Layout Shift | 0.001 |
+| Speed Index | 1.0 s |
+| Time to Interactive | 1.1 s |
 
-El puntaje de 100 en Performance supera en 30 puntos el mínimo de E3.4 y en 35 el de E3.3; el CLS de 0 confirma que las imágenes y las fuentes declaradas con dimensiones no provocan desplazamientos.
+El puntaje de 100 en Performance supera en 30 puntos el mínimo de E3.4 y en 35 el de E3.3; el CLS de 0.001 confirma que las imágenes y las fuentes declaradas con dimensiones no provocan desplazamientos.
 
 <div style="page-break-before: always;"></div>
 
