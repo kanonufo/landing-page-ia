@@ -10,7 +10,8 @@
     "audit": "node tools/audit_run.mjs",
     "video:capture": "node tools/video_capture.mjs",
     "video:build": "node tools/video_build.mjs",
-    "docs:build": "node tools/build_docs.mjs"
+    "docs:build": "node tools/build_docs.mjs",
+    "docs:apa": "node tools/build_apa.mjs"
   },
   "repository": {
     "type": "git",

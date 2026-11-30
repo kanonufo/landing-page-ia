@@ -1,0 +1,265 @@
+/* =====================================================================
+   APA 7 — Formato de estudiante para el informe final de ResumIA
+   Times New Roman 12 pt, doble espacio, márgenes de 1 pulgada,
+   sangría de primera línea y numeración de página superior derecha.
+   ===================================================================== */
+
+@page {
+  size: letter;
+  margin: 1in;
+}
+
+html {
+  font-size: 12pt;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  line-height: 2;
+  color: #000000;
+  background: #ffffff;
+  -webkit-font-smoothing: auto;
+}
+
+/* Párrafos: doble espacio, sin espacio adicional y sangría de 0.5 in */
+p {
+  margin: 0;
+  text-indent: 0.5in;
+  text-align: left;
+  orphans: 2;
+  widows: 2;
+}
+
+/* Títulos APA: nivel 1 centrado; nivel 2 al margen; nivel 3 al margen en cursiva */
+h1 {
+  margin: 0;
+  font-size: 12pt;
+  font-weight: 700;
+  line-height: 2;
+  text-align: center;
+  page-break-after: avoid;
+}
+
+h2 {
+  margin: 0;
+  font-size: 12pt;
+  font-weight: 700;
+  line-height: 2;
+  text-align: left;
+  page-break-after: avoid;
+}
+
+h3 {
+  margin: 0;
+  font-size: 12pt;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 2;
+  text-align: left;
+  page-break-after: avoid;
+}
+
+ul,
+ol {
+  margin: 0 0 0 0.5in;
+  padding: 0;
+}
+
+li {
+  margin: 0;
+  line-height: 2;
+}
+
+blockquote {
+  margin: 0 0 0 0.5in;
+  padding: 0;
+  font-style: normal;
+}
+
+blockquote p {
+  text-indent: 0;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 10pt;
+}
+
+pre {
+  margin: 0 0 12pt 0.5in;
+  padding: 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 9pt;
+  line-height: 1.2;
+  white-space: pre-wrap;
+  page-break-inside: avoid;
+}
+
+pre code {
+  font-size: 9pt;
+}
+
+/* ---------- Portada ---------- */
+
+.apa-portada {
+  padding-top: 2.4in;
+  text-align: center;
+  page-break-after: always;
+}
+
+.apa-portada p {
+  text-indent: 0;
+  text-align: center;
+  line-height: 2;
+  margin: 0;
+}
+
+.apa-portada-titulo {
+  font-weight: 700;
+}
+
+.apa-portada-autor {
+  margin-top: 1.5rem !important;
+}
+
+/* ---------- Saltos de página ---------- */
+
+.page-break {
+  page-break-before: always;
+  height: 0;
+}
+
+/* ---------- Resumen ---------- */
+
+h1#resumen + p {
+  text-indent: 0;
+}
+
+.apa-sin-sangria {
+  text-indent: 0;
+}
+
+.apa-palabras {
+  text-indent: 0;
+  margin-top: 0.5rem;
+}
+
+/* ---------- Tablas ---------- */
+
+.apa-tabla-titulo {
+  text-indent: 0;
+  text-align: left;
+  margin: 14pt 0 4pt;
+  line-height: 1.2;
+  font-size: 12pt;
+  page-break-after: avoid;
+}
+
+.apa-tabla-titulo em {
+  font-style: italic;
+}
+
+table {
+  width: 100%;
+  margin: 0 0 10pt;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+  line-height: 1.25;
+  page-break-inside: avoid;
+}
+
+thead {
+  border-top: 1.5pt solid #000000;
+  border-bottom: 1pt solid #000000;
+}
+
+tbody tr:last-child {
+  border-bottom: 1.5pt solid #000000;
+}
+
+th,
+td {
+  border: 0;
+  padding: 3pt 4pt;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-weight: 700;
+}
+
+td code,
+th code {
+  font-size: 8.8pt;
+}
+
+.apa-nota {
+  text-indent: 0;
+  text-align: left;
+  margin: 2pt 0 14pt;
+  font-size: 10pt;
+  line-height: 1.3;
+}
+
+/* ---------- Figuras ---------- */
+
+.apa-figura {
+  margin: 14pt 0 16pt;
+  padding: 0;
+  text-align: left;
+  page-break-inside: avoid;
+}
+
+.apa-figura-titulo {
+  text-indent: 0;
+  margin: 0 0 6pt;
+  line-height: 1.2;
+  font-size: 12pt;
+}
+
+.apa-figura img {
+  display: block;
+  max-width: 100%;
+  max-height: 6.4in;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #999999;
+}
+
+.apa-figura figcaption {
+  margin-top: 4pt;
+  font-size: 10pt;
+  line-height: 1.3;
+  text-indent: 0;
+  text-align: left;
+}
+
+/* ---------- Referencias ---------- */
+
+.apa-referencias p {
+  text-indent: -0.5in;
+  margin-left: 0.5in;
+  text-align: left;
+  line-height: 2;
+  word-break: break-word;
+}
+
+/* ---------- Anexos ---------- */
+
+.apa-prompt {
+  margin: 0;
+}
+
+.apa-prompt p {
+  text-indent: 0;
+  margin: 0 0 8pt;
+  line-height: 1.6;
+}
+
+.apa-prompt strong {
+  font-weight: 700;
+}
