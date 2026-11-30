@@ -263,3 +263,15 @@ th code {
 .apa-prompt strong {
   font-weight: 700;
 }
+
+/* Enlaces de video visibles y clicables dentro del informe */
+.apa-video {
+  text-indent: 0;
+  margin: 0 0 8pt;
+  overflow-wrap: anywhere;
+}
+
+.apa-video a {
+  color: #0000ee;
+  text-decoration: underline;
+}

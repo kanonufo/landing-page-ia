@@ -256,6 +256,13 @@ Las pruebas automatizadas y manuales confirmaron el flujo completo. El autoguard
 
 El repositorio público se organizó con Conventional Commits (Conventional Commits, 2025), un README profesional, seis Issues etiquetados y cerrados con referencia al commit de resolución, y un tablero Kanban con ocho tarjetas. El historial permite reconstruir la evolución del producto: identidad visual, copy, accesibilidad, validación, modo oscuro, persistencia, snippets y documentación. GitHub Pages publica la rama `master` y la URL responde públicamente (GitHub, 2025a). La verificación de publicación comparó los archivos servidos con el repositorio y confirmó que la versión desplegada es la versión final, no una copia anterior.
 
+## Videos del proyecto
+
+<p class="apa-video">La demostración del módulo de persistencia (2 min 18 s) está disponible en <https://kanonufo.github.io/landing-page-ia/docs/unidad3/E32_persistencia/demo_persistencia.mp4>.</p>
+
+<p class="apa-video">La presentación oral del proyecto (11 min 21 s) está disponible en <https://youtu.be/RWPANQKzXgY>.</p>
+
+
 # Decisiones técnicas
 
 La Tabla 6 resume las cinco decisiones que podrían haber sido distintas y que tuvieron mayor impacto.
@@ -350,7 +357,7 @@ WHATWG. (2025). *HTML Living Standard*. https://html.spec.whatwg.org/
 | E3.1 | Informe de auditoría y código corregido | 14 hallazgos, ciclo AVIA, comparación y protocolo de 12 ítems |
 | E3.2 | Diseño de persistencia y video | PDF de diseño, `persistencia.html`, video de 2:18 y capturas de DevTools |
 | E3.3 | Sistema de diseño y snippets | 16 tokens documentados, 4 prompts CREDA, 4 snippets y Lighthouse |
-| E3.4 | Landing completa y memoria | Sitio publicado, memoria de 12 páginas, anexo de verificación y presentación |
+| E3.4 | Landing completa y memoria | Sitio publicado, memoria de 12 páginas, informe APA, anexo de verificación, video de presentación y video de persistencia |
 
 <p class="apa-nota"><em>Nota.</em> Los archivos se conservan en `docs/unidad3/` y las URLs se repiten en el README del repositorio.</p>
 
