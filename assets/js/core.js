@@ -69,6 +69,46 @@
     window.addEventListener("scroll", manejarScroll, { passive: true });
   }
 
+  /* =====================  Menú móvil  ===================== */
+
+  function iniciarMenuMovil() {
+    const boton = document.querySelector(".cabecera__menu-boton");
+    const menu = document.getElementById("menu-principal");
+    if (!boton || !menu) return;
+
+    const cerrar = () => {
+      menu.classList.remove("is-open");
+      boton.setAttribute("aria-expanded", "false");
+      boton.setAttribute("aria-label", "Abrir menú de navegación");
+    };
+
+    boton.addEventListener("click", () => {
+      const abierto = menu.classList.toggle("is-open");
+      boton.setAttribute("aria-expanded", abierto ? "true" : "false");
+      boton.setAttribute("aria-label", abierto ? "Cerrar menú de navegación" : "Abrir menú de navegación");
+    });
+
+    // Cierra al elegir un enlace del menú.
+    menu.addEventListener("click", (evento) => {
+      if (evento.target.closest("a")) cerrar();
+    });
+
+    // Cierra con Escape y devuelve el foco al botón.
+    document.addEventListener("keydown", (evento) => {
+      if (evento.key === "Escape" && menu.classList.contains("is-open")) {
+        cerrar();
+        boton.focus();
+      }
+    });
+
+    // Cierra al tocar fuera de la cabecera.
+    document.addEventListener("click", (evento) => {
+      if (!menu.classList.contains("is-open")) return;
+      if (evento.target.closest(".cabecera__nav") || evento.target.closest(".cabecera__menu-boton")) return;
+      cerrar();
+    });
+  }
+
   /* =====================  Tema claro / oscuro  ===================== */
 
   function aplicarTema(tema, boton) {
@@ -112,5 +152,6 @@
   actualizarAnio();
   iniciarObservadorScroll();
   iniciarEfectoHeader();
+  iniciarMenuMovil();
   iniciarTema();
 })();
