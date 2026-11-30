@@ -1,8 +1,8 @@
 {
-  "fechaVerificacion": "2026-11-30T07:11:23.069Z",
+  "fechaVerificacion": "2026-11-30T07:25:56.030Z",
   "url": "https://kanonufo.github.io/landing-page-ia/",
   "navegador": "Chromium headless (Playwright)",
-  "tiempoDeCargaRedMs": 887,
+  "tiempoDeCargaRedMs": 937,
   "erroresConsola": [],
   "erroresDePagina": [],
   "respuestas4xx5xx": [],
@@ -21,6 +21,12 @@
     ],
     "testimonios": 3,
     "customProperties": 32,
+    "garantiasHero": [
+      "Gratis durante la beta",
+      "Sin tarjeta",
+      "Datos privados"
+    ],
+    "formularioEnDosColumnas": true,
     "snippets": {
       "faq": true,
       "countdown": true,
@@ -33,20 +39,19 @@
       "assets/js/faq.js",
       "assets/js/countdown.js",
       "assets/js/scroll-progress.js"
-    ],
-    "formularioPresente": true
+    ]
   },
   "comparacionConRepositorio": [
     {
       "archivo": "index.html",
-      "bytesRemotos": 23376,
-      "bytesLocales": 23807,
+      "bytesRemotos": 23566,
+      "bytesLocales": 24004,
       "identicoNormalizandoFinDeLinea": true
     },
     {
       "archivo": "styles.css",
-      "bytesRemotos": 24695,
-      "bytesLocales": 25864,
+      "bytesRemotos": 27660,
+      "bytesLocales": 28956,
       "identicoNormalizandoFinDeLinea": true
     },
     {
