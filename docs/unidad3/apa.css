@@ -1,12 +1,18 @@
 /* =====================================================================
-   APA 7 — Formato de estudiante para el informe final de ResumIA
-   Times New Roman 12 pt, doble espacio, márgenes de 1 pulgada,
-   sangría de primera línea y numeración de página superior derecha.
+   APA 7 + identidad visual de ResumIA
+   Informe final de Juan Pablo Barrero
+   Carta, Times New Roman 12 pt, doble espacio, márgenes de 1 pulgada.
    ===================================================================== */
 
 @page {
   size: letter;
   margin: 1in;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 html {
@@ -18,12 +24,12 @@ body {
   font-family: "Times New Roman", Times, serif;
   font-size: 12pt;
   line-height: 2;
-  color: #000000;
+  color: #0f172a;
   background: #ffffff;
   -webkit-font-smoothing: auto;
 }
 
-/* Párrafos: doble espacio, sin espacio adicional y sangría de 0.5 in */
+/* Párrafos APA: doble espacio, sin espacio adicional y sangría de 0.5 in */
 p {
   margin: 0;
   text-indent: 0.5in;
@@ -32,22 +38,43 @@ p {
   widows: 2;
 }
 
-/* Títulos APA: nivel 1 centrado; nivel 2 al margen; nivel 3 al margen en cursiva */
+a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Títulos APA con acentos visuales del sistema ResumIA */
 h1 {
-  margin: 0;
+  position: relative;
+  margin: 0 0 12pt;
   font-size: 12pt;
   font-weight: 700;
   line-height: 2;
   text-align: center;
+  color: #0f172a;
   page-break-after: avoid;
+  break-after: avoid-page;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin: 2pt auto 0;
+  background: linear-gradient(90deg, #2563eb, #f59e0b);
+  border-radius: 999px;
 }
 
 h2 {
-  margin: 0;
+  margin: 10pt 0 0;
+  padding-left: 9pt;
   font-size: 12pt;
   font-weight: 700;
   line-height: 2;
   text-align: left;
+  color: #1e3a8a;
+  border-left: 4px solid #f59e0b;
   page-break-after: avoid;
 }
 
@@ -58,7 +85,21 @@ h3 {
   font-style: italic;
   line-height: 2;
   text-align: left;
+  color: #334155;
   page-break-after: avoid;
+}
+
+/* Mantiene el título con su primer párrafo para evitar títulos huérfanos */
+h1,
+h2,
+h3 {
+  break-after: avoid-page;
+}
+
+h1 + p,
+h2 + p,
+h3 + p {
+  break-before: avoid-page;
 }
 
 ul,
@@ -85,63 +126,198 @@ blockquote p {
 code {
   font-family: "Courier New", Courier, monospace;
   font-size: 10pt;
+  color: #1e3a8a;
+  background: #eff6ff;
+  padding: 0 2pt;
+  border-radius: 2pt;
 }
 
 pre {
   margin: 0 0 12pt 0.5in;
-  padding: 0;
+  padding: 8pt;
   font-family: "Courier New", Courier, monospace;
   font-size: 9pt;
   line-height: 1.2;
   white-space: pre-wrap;
+  background: #f8fafc;
+  border-left: 3pt solid #2563eb;
   page-break-inside: avoid;
 }
 
 pre code {
   font-size: 9pt;
+  background: none;
+  padding: 0;
 }
 
 /* ---------- Portada ---------- */
 
 .apa-portada {
-  padding-top: 2.4in;
-  text-align: center;
   page-break-after: always;
+  padding: 0;
 }
 
-.apa-portada p {
+.apa-portada-tarjeta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 8.65in;
+  padding: 0.62in 0.68in;
+  overflow: hidden;
+  color: #e2e8f0;
+  background: linear-gradient(155deg, #0b1220 0%, #12224a 52%, #1e3a8a 100%);
+  border-radius: 20px;
+  box-shadow: 0 22px 55px rgba(15, 23, 42, 0.32);
+}
+
+.apa-portada-tarjeta::before {
+  content: "";
+  position: absolute;
+  top: -1.6in;
+  right: -1.4in;
+  width: 4.2in;
+  height: 4.2in;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.55), transparent 70%);
+}
+
+.apa-portada-tarjeta::after {
+  content: "";
+  position: absolute;
+  bottom: -1.5in;
+  left: -1.3in;
+  width: 3.4in;
+  height: 3.4in;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.35), transparent 70%);
+}
+
+.apa-portada-tarjeta > * {
+  position: relative;
+  z-index: 1;
+}
+
+.apa-portada-marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15pt;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.apa-logo {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16pt;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #f59e0b);
+  border-radius: 11px;
+}
+
+.apa-portada-etiqueta {
+  margin: 0.55in 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #93c5fd;
   text-indent: 0;
-  text-align: center;
-  line-height: 2;
-  margin: 0;
 }
 
 .apa-portada-titulo {
+  margin: 0.12in 0 0;
+  font-size: 25pt;
   font-weight: 700;
+  line-height: 1.18;
+  text-align: left;
+  color: #ffffff;
+}
+
+.apa-portada-titulo::after {
+  display: none;
+}
+
+.apa-portada-lema {
+  margin: 0.18in 0 0;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #cbd5e1;
+  text-indent: 0;
+}
+
+.apa-portada-linea {
+  width: 100%;
+  height: 2px;
+  margin: 0.32in 0 0.22in;
+  background: linear-gradient(90deg, #2563eb, #f59e0b 55%, transparent);
+  border-radius: 999px;
 }
 
 .apa-portada-autor {
-  margin-top: 1.5rem !important;
+  margin: 0;
+  font-size: 14pt;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #ffffff;
+  text-indent: 0;
+}
+
+.apa-portada-dato {
+  margin: 0;
+  font-size: 10pt;
+  line-height: 1.55;
+  color: #cbd5e1;
+  text-indent: 0;
+}
+
+.apa-portada-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6pt;
+  margin-top: auto;
+  padding-top: 0.28in;
+}
+
+.apa-portada-stats span {
+  padding: 5pt 9pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.5pt;
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
 }
 
 /* ---------- Página 2: video de la presentación ---------- */
 
 .apa-video-portada {
-  padding-top: 0.2in;
+  padding-top: 0.15in;
   text-align: center;
 }
 
 .apa-video-titulo {
-  font-size: 16pt;
+  margin: 0 0 2pt;
+  font-size: 17pt;
   line-height: 1.3;
-  margin: 0 0 4pt;
+  color: #0f172a;
+}
+
+.apa-video-titulo::after {
+  margin-top: 4pt;
 }
 
 .apa-video-subtitulo {
-  text-indent: 0;
-  text-align: center;
-  font-size: 12pt;
   margin: 0 0 14pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  color: #475569;
+  text-align: center;
+  text-indent: 0;
 }
 
 .apa-video-enlace {
@@ -149,41 +325,45 @@ pre code {
   display: block;
   max-width: 6.2in;
   margin: 0 auto;
+  border-radius: 12pt;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.22);
 }
 
 .apa-video-miniatura {
   display: block;
   width: 100%;
-  border: 1px solid #000000;
 }
 
 .apa-video-play {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 1.1in;
-  height: 1.1in;
+  width: 1.05in;
+  height: 1.05in;
   transform: translate(-50%, -50%);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 38pt;
-  line-height: 1.1in;
+  font-size: 36pt;
+  line-height: 1.05in;
   color: #ffffff;
   text-align: center;
-  background: rgba(0, 0, 0, 0.65);
+  background: rgba(15, 23, 42, 0.72);
+  border: 2px solid rgba(255, 255, 255, 0.8);
   border-radius: 50%;
 }
 
 .apa-video-url {
-  text-indent: 0;
-  text-align: center;
+  margin: 14pt 0 10pt;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 15pt;
-  font-weight: 700;
-  margin: 14pt 0 8pt;
+  font-weight: 800;
+  text-align: center;
+  text-indent: 0;
   overflow-wrap: anywhere;
 }
 
 .apa-video-url a {
-  color: #0000ee;
+  color: #1d4ed8;
   text-decoration: underline;
 }
 
@@ -192,21 +372,120 @@ pre code {
   align-items: center;
   justify-content: center;
   gap: 18pt;
-  margin-top: 8pt;
+  margin-top: 6pt;
+  padding: 12pt;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12pt;
 }
 
 .apa-video-qr img {
-  width: 1.5in;
-  height: 1.5in;
+  width: 1.45in;
+  height: 1.45in;
 }
 
 .apa-video-qr p {
-  text-indent: 0;
-  text-align: left;
   max-width: 3.2in;
   margin: 0;
-  font-size: 11pt;
-  line-height: 1.4;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.45;
+  color: #334155;
+  text-align: left;
+  text-indent: 0;
+}
+
+/* ---------- Contenido ---------- */
+
+.apa-toc {
+  padding-top: 0.2in;
+}
+
+.apa-toc-etiqueta {
+  margin: 0 0 4pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2563eb;
+  text-indent: 0;
+}
+
+.apa-toc-titulo {
+  margin: 0 0 18pt;
+  font-size: 27pt;
+  line-height: 1.1;
+  text-align: left;
+  color: #0f172a;
+}
+
+.apa-toc-titulo::after {
+  display: none;
+}
+
+.apa-toc-lista {
+  margin: 0 0 20pt;
+}
+
+.apa-toc-item {
+  display: flex;
+  align-items: baseline;
+  gap: 6pt;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.95;
+  text-indent: 0;
+}
+
+.apa-toc-nombre {
+  color: #0f172a;
+}
+
+.apa-toc-puntos {
+  flex: 1;
+  margin-bottom: 3pt;
+  border-bottom: 1px dotted #94a3b8;
+}
+
+.apa-toc-pagina {
+  min-width: 1.4em;
+  font-weight: 700;
+  color: #1d4ed8;
+  text-align: right;
+}
+
+.apa-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8pt;
+}
+
+.apa-stat {
+  padding: 10pt 6pt;
+  text-align: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10pt;
+}
+
+.apa-stat__valor {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 19pt;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1d4ed8;
+}
+
+.apa-stat__etiqueta {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7.5pt;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #64748b;
 }
 
 /* ---------- Saltos de página ---------- */
@@ -227,47 +506,59 @@ h1#resumen + p {
 }
 
 .apa-palabras {
-  text-indent: 0;
   margin-top: 0.5rem;
+  text-indent: 0;
 }
 
 /* ---------- Tablas ---------- */
 
 .apa-tabla-titulo {
-  text-indent: 0;
-  text-align: left;
   margin: 14pt 0 4pt;
-  line-height: 1.2;
-  font-size: 12pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.3;
+  text-align: left;
+  text-indent: 0;
+  color: #1d4ed8;
   page-break-after: avoid;
+}
+
+.apa-tabla-titulo strong {
+  display: inline-block;
+  margin-right: 6pt;
+  font-size: 9pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .apa-tabla-titulo em {
   font-style: italic;
+  color: #0f172a;
 }
 
 table {
   width: 100%;
   margin: 0 0 10pt;
   border-collapse: collapse;
-  font-size: 9.5pt;
-  line-height: 1.25;
-  page-break-inside: avoid;
+  font-size: 9.3pt;
+  line-height: 1.28;
+  page-break-inside: auto;
 }
 
 thead {
-  border-top: 1.5pt solid #000000;
-  border-bottom: 1pt solid #000000;
+  display: table-header-group;
+  background: #0f172a;
+  color: #ffffff;
 }
 
-tbody tr:last-child {
-  border-bottom: 1.5pt solid #000000;
+tr {
+  page-break-inside: avoid;
 }
 
 th,
 td {
   border: 0;
-  padding: 3pt 4pt;
+  padding: 4pt 5pt;
   text-align: left;
   vertical-align: top;
 }
@@ -276,17 +567,32 @@ th {
   font-weight: 700;
 }
 
+tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tbody tr:last-child {
+  border-bottom: 1.5pt solid #0f172a;
+}
+
 td code,
 th code {
-  font-size: 8.8pt;
+  font-size: 8.6pt;
+  background: #eff6ff;
 }
 
 .apa-nota {
-  text-indent: 0;
-  text-align: left;
   margin: 2pt 0 14pt;
-  font-size: 10pt;
-  line-height: 1.3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  text-align: left;
+  text-indent: 0;
+  color: #475569;
 }
 
 /* ---------- Figuras ---------- */
@@ -299,35 +605,117 @@ th code {
 }
 
 .apa-figura-titulo {
-  text-indent: 0;
   margin: 0 0 6pt;
-  line-height: 1.2;
-  font-size: 12pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.3;
+  text-indent: 0;
+  color: #1d4ed8;
+}
+
+.apa-figura-titulo strong {
+  display: inline-block;
+  margin-right: 6pt;
+  font-size: 9pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.apa-figura-titulo em {
+  font-style: italic;
+  color: #0f172a;
 }
 
 .apa-figura img {
   display: block;
   max-width: 100%;
-  max-height: 6.4in;
+  max-height: 6.2in;
   width: auto;
   height: auto;
   margin: 0 auto;
-  border: 1px solid #999999;
+  border-radius: 10pt;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.18);
 }
 
 .apa-figura figcaption {
-  margin-top: 4pt;
-  font-size: 10pt;
-  line-height: 1.3;
-  text-indent: 0;
+  margin-top: 5pt;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
   text-align: left;
+  text-indent: 0;
+  color: #475569;
+}
+
+/* ---------- Callouts ---------- */
+
+.callout {
+  margin: 10pt 0 14pt;
+  padding: 10pt 14pt;
+  background: #eff6ff;
+  border-left: 4pt solid #2563eb;
+  border-radius: 8pt;
+  page-break-inside: avoid;
+}
+
+.callout p {
+  margin: 0;
+  text-indent: 0;
+  line-height: 1.45;
+}
+
+.callout__titulo {
+  margin-bottom: 3pt !important;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.5pt;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #1d4ed8;
+}
+
+.callout__texto {
+  font-size: 10.5pt;
+  color: #1e293b;
+}
+
+.callout--alerta {
+  background: #fef2f2;
+  border-left-color: #dc2626;
+}
+
+.callout--alerta .callout__titulo {
+  color: #b91c1c;
+}
+
+.callout--exito {
+  background: #f0fdf4;
+  border-left-color: #16a34a;
+}
+
+.callout--exito .callout__titulo {
+  color: #15803d;
+}
+
+.callout--cita {
+  margin-top: 16pt;
+  padding: 14pt 18pt;
+  font-size: 12pt;
+  font-style: italic;
+  color: #0f172a;
+  background: #fffbeb;
+  border-left-color: #f59e0b;
+}
+
+.callout--cita p {
+  line-height: 1.5;
 }
 
 /* ---------- Referencias ---------- */
 
 .apa-referencias p {
-  text-indent: -0.5in;
   margin-left: 0.5in;
+  text-indent: -0.5in;
   text-align: left;
   line-height: 2;
   word-break: break-word;
@@ -340,23 +728,24 @@ th code {
 }
 
 .apa-prompt p {
-  text-indent: 0;
   margin: 0 0 8pt;
   line-height: 1.6;
+  text-indent: 0;
 }
 
 .apa-prompt strong {
   font-weight: 700;
+  color: #1e3a8a;
 }
 
 /* Enlaces de video visibles y clicables dentro del informe */
 .apa-video {
-  text-indent: 0;
   margin: 0 0 8pt;
+  text-indent: 0;
   overflow-wrap: anywhere;
 }
 
 .apa-video a {
-  color: #0000ee;
+  color: #1d4ed8;
   text-decoration: underline;
 }

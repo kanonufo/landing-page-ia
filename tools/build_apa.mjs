@@ -28,8 +28,10 @@ await page.pdf({
   format: "Letter",
   printBackground: true,
   displayHeaderFooter: true,
-  headerTemplate: '<div style="width:100%;font-family:Times New Roman,serif;font-size:12px;text-align:right;"><span class="pageNumber"></span></div>',
-  footerTemplate: "<div></div>",
+  headerTemplate:
+    '<div style="width:100%;font-family:Arial,Helvetica,sans-serif;font-size:8.5px;color:#64748b;display:flex;justify-content:space-between;padding:0 0 3px;border-bottom:1px solid #e2e8f0;"><span>ResumIA · Informe final</span><span class="pageNumber"></span></div>',
+  footerTemplate:
+    '<div style="width:100%;font-family:Arial,Helvetica,sans-serif;font-size:7px;color:#94a3b8;text-align:center;">Juan Pablo Barrero · ResumIA · 2026</div>',
   margin: { top: "1in", bottom: "1in", left: "1in", right: "1in" }
 });
 await browser.close();

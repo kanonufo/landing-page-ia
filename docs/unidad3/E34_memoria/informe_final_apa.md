@@ -1,25 +1,58 @@
 <div class="apa-portada">
-  <p class="apa-portada-titulo">ResumIA: desarrollo de una landing page con inteligencia artificial, auditoría de código y persistencia de datos</p>
-  <p class="apa-portada-autor">Juan Pablo Barrero</p>
-  <p class="apa-portada-dato">Universidad Pedagógica y Tecnológica de Colombia</p>
-  <p class="apa-portada-dato">Tecnología de Programación de Sistemas Informáticos</p>
-  <p class="apa-portada-dato">Electiva: Landing Pages. Desarrollo Web Acelerado con Google AI Studio y Gemini</p>
-  <p class="apa-portada-dato">Jorge Leonardo Barajas Mendivelso</p>
-  <p class="apa-portada-dato">30 de noviembre de 2026</p>
+<div class="apa-portada-tarjeta">
+<div class="apa-portada-marca"><span class="apa-logo">R</span><span>ResumIA</span></div>
+<p class="apa-portada-etiqueta">Informe final · APA 7</p>
+<h1 class="apa-portada-titulo">ResumIA: desarrollo de una landing page con inteligencia artificial, auditoría de código y persistencia de datos</h1>
+<p class="apa-portada-lema">Producto, proceso, auditoría y evidencia de una landing construida con IA.</p>
+<div class="apa-portada-linea"></div>
+<p class="apa-portada-autor">Juan Pablo Barrero</p>
+<p class="apa-portada-dato">Universidad Pedagógica y Tecnológica de Colombia</p>
+<p class="apa-portada-dato">Tecnología de Programación de Sistemas Informáticos</p>
+<p class="apa-portada-dato">Electiva: Landing Pages. Desarrollo Web Acelerado con Google AI Studio y Gemini</p>
+<p class="apa-portada-dato">Jorge Leonardo Barajas Mendivelso</p>
+<p class="apa-portada-dato">30 de noviembre de 2026</p>
+<div class="apa-portada-stats"><span>14 hallazgos</span><span>100 Lighthouse</span><span>0 errores</span><span>4 snippets</span></div>
+</div>
 </div>
 
 <div class="apa-video-portada">
-  <h1 class="apa-video-titulo">Video de la presentación</h1>
-  <p class="apa-video-subtitulo">ResumIA · Presentación oral del proyecto · 11 min 21 s</p>
+<h1 class="apa-video-titulo">Video de la presentación</h1>
+<p class="apa-video-subtitulo">ResumIA · Presentación oral del proyecto · 11 min 21 s</p>
+<a class="apa-video-enlace" href="https://youtu.be/RWPANQKzXgY">
+<img class="apa-video-miniatura" src="media/video_presentacion.jpg" alt="Miniatura del video de la presentación oral de ResumIA">
+<span class="apa-video-play" aria-hidden="true">▶</span>
+</a>
+<p class="apa-video-url"><a href="https://youtu.be/RWPANQKzXgY">https://youtu.be/RWPANQKzXgY</a></p>
+<div class="apa-video-qr"><img src="media/qr_video.png" alt="Código QR con el enlace al video de la presentación"><p>Pulse la miniatura o el enlace, o escanee el código QR con el teléfono para abrir el video en YouTube.</p></div>
+</div>
 
-  <a class="apa-video-enlace" href="https://youtu.be/RWPANQKzXgY">
-    <img class="apa-video-miniatura" src="media/video_presentacion.jpg" alt="Miniatura del video de la presentación oral de ResumIA">
-    <span class="apa-video-play" aria-hidden="true">▶</span>
-  </a>
+<div class="page-break"></div>
 
-  <p class="apa-video-url"><a href="https://youtu.be/RWPANQKzXgY">https://youtu.be/RWPANQKzXgY</a></p>
-
-  <div class="apa-video-qr"><img src="media/qr_video.png" alt="Código QR con el enlace al video de la presentación"><p>Pulse la miniatura o el enlace, o escanee el código QR con el teléfono para abrir el video en YouTube.</p></div>
+<div class="apa-toc">
+<p class="apa-toc-etiqueta">Informe final · ResumIA</p>
+<h1 class="apa-toc-titulo">Contenido</h1>
+<div class="apa-toc-lista">
+<p class="apa-toc-item"><span class="apa-toc-nombre">Video de la presentación</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">2</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Resumen</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">4</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Introducción</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">5</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Marco referencial</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">6</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Metodología</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">8</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Desarrollo del producto</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">10</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Auditoría crítica del código generado</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">16</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Resultados</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">19</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Decisiones técnicas</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">22</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Discusión</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">23</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Conclusiones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">25</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Recomendaciones</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">25</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Referencias</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">27</span></p>
+<p class="apa-toc-item"><span class="apa-toc-nombre">Anexos</span><span class="apa-toc-puntos"></span><span class="apa-toc-pagina">29</span></p>
+</div>
+<div class="apa-stats">
+<div class="apa-stat"><span class="apa-stat__valor">14</span><span class="apa-stat__etiqueta">hallazgos</span></div>
+<div class="apa-stat"><span class="apa-stat__valor">100</span><span class="apa-stat__etiqueta">Lighthouse</span></div>
+<div class="apa-stat"><span class="apa-stat__valor">0</span><span class="apa-stat__etiqueta">errores</span></div>
+<div class="apa-stat"><span class="apa-stat__valor">4</span><span class="apa-stat__etiqueta">snippets</span></div>
+</div>
 </div>
 
 <div class="page-break"></div>
@@ -186,6 +219,8 @@ La sección auditada fue el formulario de registro con validación, persistencia
 
 La auditoría identificó catorce hallazgos: cuatro críticos, seis moderados y cuatro menores. La Tabla 3 resume los seis más relevantes; el inventario completo se incluye en el Anexo C.
 
+<div class="callout callout--alerta"><p class="callout__titulo">Cuatro hallazgos críticos</p><p class="callout__texto">XSS por <code>innerHTML</code>, XHR sincrónico, <code>document.write</code> y datos personales en consola.</p></div>
+
 <p class="apa-tabla-titulo"><strong>Tabla 3</strong><br><em>Hallazgos principales de la auditoría</em></p>
 
 | N.º | Línea | Fragmento | Tipología | Severidad | Impacto |
@@ -230,6 +265,8 @@ El protocolo se organizó en tres categorías: seguridad, calidad del código y 
 ## Calidad técnica y rendimiento
 
 La verificación final se ejecutó sobre el sitio publicado, no sobre una copia local. La Tabla 5 resume los resultados.
+
+<div class="callout callout--exito"><p class="callout__titulo">Verificación en producción</p><p class="callout__texto">100 en Performance, Accessibility, Best Practices y SEO · 0 errores de consola · 0 respuestas 4xx.</p></div>
 
 <p class="apa-tabla-titulo"><strong>Tabla 5</strong><br><em>Resultados de la verificación en producción</em></p>
 
@@ -307,11 +344,15 @@ El rediseño visual final confirma la misma lección en otro plano. La primera v
 
 Volveré a usar este flujo en proyectos reales, con dos condiciones. Primero, nunca en rutas que toquen datos personales, autenticación o pagos sin una revisión humana y pruebas específicas. Segundo, siempre con un sistema de diseño y un protocolo de auditoría escritos antes de generar, porque la IA rinde mejor cuando hereda reglas y peor cuando improvisa. La experiencia concreta de este proyecto lo demuestra: los cuatro snippets solo fueron coherentes cuando existieron tokens, convención y protocolo; el formulario solo fue confiable cuando el autoguardado, la limpieza y el estado convertido se probaron con evidencia.
 
+<div class="page-break"></div>
+
 # Conclusiones
 
 El proyecto cumplió los objetivos propuestos. La landing page está publicada, responde públicamente y obtiene 100 puntos en las cuatro categorías de Lighthouse. El formulario implementa las cinco funciones exigidas y su comportamiento se verificó con evidencia de DevTools y de la red. La auditoría identificó catorce hallazgos y corrigió los cuatro críticos; el código final no registra errores de consola ni respuestas 4xx. El sistema de diseño, los cuatro snippets y la documentación permiten que otra persona entienda, reproduzca y continúe el trabajo.
 
 La conclusión que me llevo no es que la IA sea buena o mala, sino que amplifica. Amplifica la velocidad de quien sabe qué quiere y la deuda de quien no revisa. En ResumIA, esa diferencia se ve en una línea: `innerHTML` habría bastado para que el saludo se viera bien; `textContent` es lo que hace que el saludo sea seguro. Elegir la segunda no fue una decisión estética. Fue la prueba de que el criterio humano sigue siendo el componente no delegable del desarrollo.
+
+<div class="callout callout--cita"><p>“<code>innerHTML</code> habría bastado para que el saludo se viera bien; <code>textContent</code> es lo que hace que el saludo sea seguro.”</p></div>
 
 # Recomendaciones
 

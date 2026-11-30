@@ -132,7 +132,7 @@ Evidencias: [`anexo_verificacion.pdf`](docs/unidad3/E34_memoria/anexo_verificaci
 
 ## Informe final en APA
 
-El [`informe_final_apa.pdf`](docs/unidad3/E34_memoria/informe_final_apa.pdf) integra en un solo documento el producto, el marco referencial, la metodología de cinco fases, el sistema de diseño, la persistencia, la auditoría de los 14 hallazgos, los resultados, las decisiones técnicas, la discusión y las referencias. Sigue el formato APA 7 para estudiante: carta, Times New Roman 12 pt, doble espacio, portada, resumen, numeración superior derecha y referencias con sangría francesa. Autor: **Juan Pablo Barrero**.
+El [`informe_final_apa.pdf`](docs/unidad3/E34_memoria/informe_final_apa.pdf) integra en un solo documento el producto, el marco referencial, la metodología de cinco fases, el sistema de diseño, la persistencia, la auditoría de los 14 hallazgos, los resultados, las decisiones técnicas, la discusión y las referencias. Sigue el formato APA 7 para estudiante: carta, Times New Roman 12 pt, doble espacio, portada, resumen, numeración superior derecha y referencias con sangría francesa. Incluye una portada diseñada, una página de video con miniatura, enlace y código QR, y un índice con números de página. Autor: **Juan Pablo Barrero**.
 
 ## Créditos
 
